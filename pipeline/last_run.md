@@ -2,15 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-11-24 04:38 UTC
-
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-15, wrchina_updated 2026-11-23, counters_updated 2026-11-21.
-- Partie A (RPN) : WebSearch extended → https://www.riftpatchnotes.com/champion/ahri ; « updated 2026-11-15 » = meta_updated → rien à faire. WebFetch : 1 réussi, 0 échec.
-- Partie B (wrchina.gg) : WebSearch extended → https://wrchina.gg/c/nasus/ ; 143 liens /c/<slug>/ recopiés, « stats updated 2026-11-23 » = wrchina_updated et partie A inchangée → rien à faire. WebFetch : 1 réussi, 0 échec.
-- Partie C (SeeMeta) : WebSearch → https://seemeta.com/en/wild-rift/champions ; « Stats for November 22, 2026 » ≠ counters_updated (2026-11-21) → 4 morceaux à extraire. WebFetch : 1 réussi, 0 échec.
-- Partie C (SeeMeta, Stats for November 22, 2026) : 4 morceaux (offsets 0/100000/200000/300000, 4 sous-agents) ; chaque réponse = ~40 000 caractères en texte brut + résumé JSON (morceau 1 : Aatrox→Kindred, 2 : Jayce→Sett, 3 : Pyke→Yasuo, 4 : Volibear→Zyra) ; chevauchements recollés (Kindred et Yasuo complétés par le morceau suivant, doublons retirés des fichiers seemeta/*.json). Orianna, Riven, Sion, Ziggs absents des réponses → recherche ciblée (offsets 140000, 175000) : Orianna et Riven présents sans tableau de matchups (source) ; Sion et Ziggs se trouvaient dans le texte brut des morceaux 3 et 4 sans matchups. Leona : liste « faciles » limitée à 2 adversaires. counters.py 2026-11-22 : contrôle croisé 846/846, 118 champions, 142 lanes ; check.py OK. WebFetch : 6 réussis (4 morceaux + 2 ciblés), 0 échec.
-- Fin : matchups mis à jour (counters_updated 2026-11-22) ; builds inchangés (meta_updated 2026-11-15, wrchina_updated 2026-11-23). Total WebFetch : 9 réussis (date RPN, liens+date wrchina, date SeeMeta, 4 morceaux, 2 ciblés), 0 échec, aucune erreur.
-
 ## Exécution du 2026-11-25 04:38 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-15, wrchina_updated 2026-11-23, counters_updated 2026-11-22.
@@ -53,3 +44,7 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - Partie C (SeeMeta, Stats for November 26, 2026) : 4 morceaux (offsets 0/100000/200000/300000, 4 sous-agents, JSON renvoyé directement) ; Jax coupé en fin de morceau 1 → WebFetch ciblés (offsets 90000/100000/200000/50000) : Jax ajouté ; Lillia sans matchups sur la page ; Skarner et Vex non trouvés ; Fizz Jungle et Vel'Koz Support absents. counters.py 2026-11-26 : contrôle croisé 908/908, 118 champions, 143 lanes ; check.py OK. WebFetch : 10 réussis, 0 échec.
 - Fin : builds.json mis à jour (meta_updated 2026-11-22 inchangé, wrchina_updated 2026-11-28, counters_updated 2026-11-26). wrchina : 142/142 pages obtenues en 3 passes, 43 lignes modifiées, 12 pages périmées. RPN : rien à faire. Total WebFetch ≈ 254 tentés, 209 réussis, 45 en échec (tous PROVENANCE_REQUIRED, 2 messages ci-dessus) ; aucune page en échec à la fin.
 - Ajout de Hwei (demande de l'utilisateur) : absent des slugs, donc jamais récupéré. wrchina https://wrchina.gg/c/hwei/ (stats 2026-11-28, lanes Mid et Support) ajouté à wrchina.jsonl ; entrée hwei dans new_champions.json + ligne minimale dans rpn.jsonl (page RiftPatchNotes Hwei bloquée : PROVENANCE_REQUIRED « The permission request for this URL was not answered in time… »). merge_meta.py → 143 champions, wrchina 140 ; check.py OK. Les prochaines exécutions récupèrent Hwei comme les autres.
+
+## Exécution du 2026-11-29 04:38 UTC
+
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-22, wrchina_updated 2026-11-28, counters_updated 2026-11-26.
