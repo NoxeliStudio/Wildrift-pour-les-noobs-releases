@@ -2,14 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-11-26 04:38 UTC
-
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-22, wrchina_updated 2026-11-25, counters_updated 2026-11-23.
-- Partie A (RPN) : WebSearch extended → https://www.riftpatchnotes.com/champion/ahri ; « updated 2026-11-22 » = meta_updated → rien à faire. WebFetch : 1 réussi, 0 échec.
-- Partie B (wrchina.gg) : WebSearch extended → https://wrchina.gg/c/nasus/ ; 143 liens /c/<slug>/ recopiés, « stats updated 2026-11-25 » = wrchina_updated et partie A inchangée → rien à faire. WebFetch : 1 réussi, 0 échec.
-- Partie C (SeeMeta) : WebSearch → https://seemeta.com/en/wild-rift/champions ; « Stats for November 23, 2026 » = counters_updated → rien à faire. WebFetch : 1 réussi, 0 échec.
-- Fin : aucune donnée modifiée (meta_updated 2026-11-22, wrchina_updated 2026-11-25, counters_updated 2026-11-23). Total WebFetch : 3 réussis, 0 échec, aucune erreur.
-
 ## Exécution du 2026-11-27 04:38 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-22, wrchina_updated 2026-11-25, counters_updated 2026-11-23.
@@ -50,3 +42,7 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - Dates lues (WebSearch → WebFetch via sous-agents) : RPN https://www.riftpatchnotes.com/champion/ahri « updated 2026-11-22 » = meta_updated → partie A rien à faire ; wrchina https://wrchina.gg/c/nasus/ « stats updated 2026-11-29 » = wrchina_updated et partie A inchangée → partie B rien à faire (143 liens /c/ recopiés) ; SeeMeta https://seemeta.com/en/wild-rift/champions « Stats for November 28, 2026 » ≠ 2026-11-27 → partie C à faire. WebFetch : 3 réussis, 0 échec.
 - Partie C (SeeMeta, Stats for November 28, 2026) : 10 morceaux (offsets 0 à 306000 par pas de 34000, 5 sous-agents, ~40 000 caractères mot pour mot par appel ; JSON construit depuis le texte mot pour mot, sauf la ligne offset 0/34000 tirée du résumé et vérifiée par sondage) → seemeta/1.json … 5.json (anciens 1-8 remplacés). counters.py 2026-11-28 : contrôle croisé 854/854, 114 champions, 137 lanes ; check.py OK. Evelynn, Ezreal, Kayle, Lillia, Nautilus, Nidalee sans tableau de matchups sur la page (vérification ciblée, offsets 40000/165000) ; Yone et Zed Jungle absents de la page ; Nami ajoutée. WebFetch : 12 réussis, 0 échec.
 - Fin : builds.json mis à jour (meta_updated 2026-11-22 et wrchina_updated 2026-11-29 inchangés, counters_updated 2026-11-28). Parties A et B : rien à faire. Total WebFetch : 15 réussis, 0 échec, aucune erreur.
+
+## Exécution du 2026-12-01 04:38 UTC
+
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-22, wrchina_updated 2026-11-29, counters_updated 2026-11-28.
