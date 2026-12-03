@@ -2,18 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-11-28 04:37 UTC
-
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-22, wrchina_updated 2026-11-27, counters_updated 2026-11-25.
-- Dates lues (WebSearch → WebFetch) : RPN https://www.riftpatchnotes.com/champion/ahri « updated 2026-11-22 » = meta_updated → partie A rien à faire ; wrchina https://wrchina.gg/c/nasus/ « stats updated 2026-11-28 » ≠ 2026-11-27 → partie B à faire ; SeeMeta https://seemeta.com/en/wild-rift/champions « Stats for November 26, 2026 » ≠ 2026-11-25 → partie C à faire. WebFetch : 3 réussis, 0 échec.
-- Partie B, 1re passe (142 pages /c/, 6 sous-agents de 23-24 pages, liens recopiés depuis https://wrchina.gg/c/nasus/, 6 index réussis) : 62 pages lues, 26 WebFetch en échec ; les sous-agents se sont arrêtés après la 1re erreur (75 pages non tentées). Erreurs exactes : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time. Do not retry. Continue without this page and report the blocked URL in your findings."}` et `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. Do not retry. Continue without this page and report the blocked URL in your findings."}`. WebFetch a renvoyé le texte brut des pages : JSON transcrit par les sous-agents.
-- Partie B, 2e passe (75 pages, 6 sous-agents de 12-13 pages, 6 index réussis) : 64 pages réussies, 19 WebFetch en échec (8 réussis au 2e essai), mêmes 2 messages d'erreur ; 11 pages encore en échec.
-- Partie B, 3e passe (11 pages : kogmaw sett skarner syndra tryndamere veigar shen velkoz swain shyvana sylas, lots de 3) : index + 11 pages réussis, 0 échec.
-- Bilan B : 142/142 pages obtenues ; 130 complètes, 12 périmées (> 10 jours : garen heimerdinger hecarim karma pantheon twisted-fate kaisa zoe ryze yuumi rengar sylas, anciennes lignes gardées). 43 lignes ajoutées à wrchina.jsonl, 87 identiques. Runes chinoises normalisées (凌弱 → Cheap Shot, 以绪塔尔种子罐 → Ixtali Seedjar) ; Twitch : lane Jungle retirée (comme le 27). merge_meta.py 2026-11-22 → wrchina 139 champions ; objets inconnus seulement hors cœurs ; check.py OK ; wrchina_updated 2026-11-28.
-- Partie C (SeeMeta, Stats for November 26, 2026) : 4 morceaux (offsets 0/100000/200000/300000, 4 sous-agents, JSON renvoyé directement) ; Jax coupé en fin de morceau 1 → WebFetch ciblés (offsets 90000/100000/200000/50000) : Jax ajouté ; Lillia sans matchups sur la page ; Skarner et Vex non trouvés ; Fizz Jungle et Vel'Koz Support absents. counters.py 2026-11-26 : contrôle croisé 908/908, 118 champions, 143 lanes ; check.py OK. WebFetch : 10 réussis, 0 échec.
-- Fin : builds.json mis à jour (meta_updated 2026-11-22 inchangé, wrchina_updated 2026-11-28, counters_updated 2026-11-26). wrchina : 142/142 pages obtenues en 3 passes, 43 lignes modifiées, 12 pages périmées. RPN : rien à faire. Total WebFetch ≈ 254 tentés, 209 réussis, 45 en échec (tous PROVENANCE_REQUIRED, 2 messages ci-dessus) ; aucune page en échec à la fin.
-- Ajout de Hwei (demande de l'utilisateur) : absent des slugs, donc jamais récupéré. wrchina https://wrchina.gg/c/hwei/ (stats 2026-11-28, lanes Mid et Support) ajouté à wrchina.jsonl ; entrée hwei dans new_champions.json + ligne minimale dans rpn.jsonl (page RiftPatchNotes Hwei bloquée : PROVENANCE_REQUIRED « The permission request for this URL was not answered in time… »). merge_meta.py → 143 champions, wrchina 140 ; check.py OK. Les prochaines exécutions récupèrent Hwei comme les autres.
-
 ## Exécution du 2026-11-29 04:38 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-22, wrchina_updated 2026-11-28, counters_updated 2026-11-26.
@@ -59,3 +47,7 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - Bilan B : 133 pages complètes, 10 périmées (> 10 jours : ambessa camille darius rengar sylas twisted-fate twitch vladimir yuumi zeri, anciennes lignes gardées). 21 lignes ajoutées à wrchina.jsonl, 112 identiques. Runes chinoises normalisées (凌弱 → Cheap Shot, 以绪塔尔种子罐 → Ixtali Seedjar). merge_meta.py 2026-11-29 → 143 champions, wrchina 139 ; objets inconnus seulement hors cœurs (mêmes 7 que le 01/12) ; check.py OK ; wrchina_updated 2026-12-02.
 - Partie C : seemeta/1.json … 4.json (anciens 01-10 remplacés). counters.py 2026-11-30 : contrôle croisé 856/856, 116 champions, 139 lanes ; check.py OK.
 - Fin : builds.json mis à jour (meta_updated 2026-11-29 inchangé, wrchina_updated 2026-12-02, counters_updated 2026-11-30). RPN : rien à faire. Total WebFetch ≈ 216 tentés (3 dates, 16 index, ≈ 189 pages wrchina, 4 SeeMeta), ≈ 160 réussis, ≈ 56 en échec (tous PROVENANCE_REQUIRED, 2 messages ci-dessus) ; aucune page en échec à la fin.
+
+## Exécution du 2026-12-03 04:37 UTC
+
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-02, counters_updated 2026-11-30.
