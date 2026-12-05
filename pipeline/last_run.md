@@ -2,13 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-11-30 04:38 UTC
-
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-22, wrchina_updated 2026-11-29, counters_updated 2026-11-27.
-- Dates lues (WebSearch → WebFetch via sous-agents) : RPN https://www.riftpatchnotes.com/champion/ahri « updated 2026-11-22 » = meta_updated → partie A rien à faire ; wrchina https://wrchina.gg/c/nasus/ « stats updated 2026-11-29 » = wrchina_updated et partie A inchangée → partie B rien à faire (143 liens /c/ recopiés) ; SeeMeta https://seemeta.com/en/wild-rift/champions « Stats for November 28, 2026 » ≠ 2026-11-27 → partie C à faire. WebFetch : 3 réussis, 0 échec.
-- Partie C (SeeMeta, Stats for November 28, 2026) : 10 morceaux (offsets 0 à 306000 par pas de 34000, 5 sous-agents, ~40 000 caractères mot pour mot par appel ; JSON construit depuis le texte mot pour mot, sauf la ligne offset 0/34000 tirée du résumé et vérifiée par sondage) → seemeta/1.json … 5.json (anciens 1-8 remplacés). counters.py 2026-11-28 : contrôle croisé 854/854, 114 champions, 137 lanes ; check.py OK. Evelynn, Ezreal, Kayle, Lillia, Nautilus, Nidalee sans tableau de matchups sur la page (vérification ciblée, offsets 40000/165000) ; Yone et Zed Jungle absents de la page ; Nami ajoutée. WebFetch : 12 réussis, 0 échec.
-- Fin : builds.json mis à jour (meta_updated 2026-11-22 et wrchina_updated 2026-11-29 inchangés, counters_updated 2026-11-28). Parties A et B : rien à faire. Total WebFetch : 15 réussis, 0 échec, aucune erreur.
-
 ## Exécution du 2026-12-01 04:38 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-22, wrchina_updated 2026-11-29, counters_updated 2026-11-28.
@@ -55,3 +48,7 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - Bilan B : 141/143 pages ; 138 complètes, 3 périmées (> 10 jours : ambessa kassadin sylas, anciennes lignes gardées). 58 lignes ajoutées à wrchina.jsonl, 80 identiques. Runes chinoises normalisées (凌弱 → Cheap Shot, 以绪塔尔种子罐 → Ixtali Seedjar) ; Twitch : lane Jungle retirée (runes vides, check.py en échec sinon). merge_meta.py 2026-11-29 → 143 champions, wrchina 141 ; objets inconnus seulement hors cœurs (mêmes 7 que les jours précédents) ; check.py OK ; wrchina_updated 2026-12-04. WebFetch partie B ≈ 210 tentés (≈ 125 + 4 index par les sous-agents, 34 en session principale), ≈ 145 réussis, ≈ 65 en échec (tous PROVENANCE_REQUIRED).
 - Partie C : seemeta/1.json … 4.json remplacés (33 + 35 + 37 + 11 champions ; Aatrox absent de la page lue). counters.py 2026-12-02 : contrôle croisé 830/830, 116 champions, 140 lanes ; check.py OK.
 - Fin : builds.json mis à jour (meta_updated 2026-11-29 inchangé, wrchina_updated 2026-12-04, counters_updated 2026-12-02). RPN : rien à faire. Total WebFetch ≈ 230 tentés, ≈ 158 réussis, ≈ 72 en échec (tous PROVENANCE_REQUIRED) ; pages encore en échec à la fin : wrchina shyvana, soraka.
+
+## Exécution du 2026-12-05 04:37 UTC
+
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-04, counters_updated 2026-12-02.
