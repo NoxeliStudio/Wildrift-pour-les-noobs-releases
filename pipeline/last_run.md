@@ -2,17 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-12-02 04:38 UTC
-
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-01, counters_updated 2026-11-29.
-- Dates lues (WebSearch → WebFetch) : RPN https://www.riftpatchnotes.com/champion/ahri « updated 2026-11-29 » = meta_updated → partie A rien à faire ; wrchina https://wrchina.gg/c/nasus/ « stats updated 2026-12-02 » ≠ 2026-12-01 → partie B à faire ; SeeMeta https://seemeta.com/en/wild-rift/champions « Stats for November 30, 2026 » ≠ 2026-11-29 → partie C à faire. WebFetch : 3 réussis, 0 échec.
-- Partie B, 1re passe (143 pages /c/, 12 sous-agents de 11-12 pages, lots de 4 + 1 nouvel essai par page en échec, liens recopiés depuis https://wrchina.gg/c/nasus/, 12 index réussis) : 120 pages lues, ≈ 55 WebFetch en échec (dont ≈ 32 réussis au nouvel essai) ; 3 sous-agents n'ont pas refait les pages en échec (« Do not retry »). Erreurs exactes : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. Do not retry. Continue without this page and report the blocked URL in your findings."}` et `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time. Do not retry. Continue without this page and report the blocked URL in your findings."}`. 2e passe en cours (23 pages : seraphine sett shen shyvana sion skarner smolder soraka swain lissandra lucian lulu lux maokai master-yi mel sylas syndra taliyah talon tryndamere urgot yunara).
-- Partie C (SeeMeta, « Stats for November 30, 2026 ») : 4 WebFetch (offsets 0/100000/200000/300000, 2 sous-agents), 4 réussis, 0 échec ; JSON écrit par l'outil (34 + 31 + 39 + 12 champions).
-- Partie B, 2e passe (23 pages, 4 sous-agents de 5-6 pages, une par une, 4 index réussis) : 23 pages lues, 1 WebFetch en échec (taliyah, réussi au nouvel essai ; erreur exacte : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. Do not retry. Continue without this page and report the blocked URL in your findings."}`) → 143/143 pages obtenues.
-- Bilan B : 133 pages complètes, 10 périmées (> 10 jours : ambessa camille darius rengar sylas twisted-fate twitch vladimir yuumi zeri, anciennes lignes gardées). 21 lignes ajoutées à wrchina.jsonl, 112 identiques. Runes chinoises normalisées (凌弱 → Cheap Shot, 以绪塔尔种子罐 → Ixtali Seedjar). merge_meta.py 2026-11-29 → 143 champions, wrchina 139 ; objets inconnus seulement hors cœurs (mêmes 7 que le 01/12) ; check.py OK ; wrchina_updated 2026-12-02.
-- Partie C : seemeta/1.json … 4.json (anciens 01-10 remplacés). counters.py 2026-11-30 : contrôle croisé 856/856, 116 champions, 139 lanes ; check.py OK.
-- Fin : builds.json mis à jour (meta_updated 2026-11-29 inchangé, wrchina_updated 2026-12-02, counters_updated 2026-11-30). RPN : rien à faire. Total WebFetch ≈ 216 tentés (3 dates, 16 index, ≈ 189 pages wrchina, 4 SeeMeta), ≈ 160 réussis, ≈ 56 en échec (tous PROVENANCE_REQUIRED, 2 messages ci-dessus) ; aucune page en échec à la fin.
-
 ## Exécution du 2026-12-03 04:37 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-02, counters_updated 2026-11-30.
@@ -47,3 +36,7 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - Bilan B : 139 pages complètes, 3 périmées (vladimir warwick yuumi). 66 lignes ajoutées à wrchina.jsonl (dates 2026-12-04 à 2026-12-06), 73 identiques. Runes chinoises normalisées (凌弱 → Cheap Shot, 以绪塔尔种子罐 → Ixtali Seedjar) ; Twitch : lane Jungle retirée (check.py en échec sinon : runes vides). merge_meta.py 2026-11-29 → 143 champions, wrchina 141 ; objets inconnus seulement hors cœurs (mêmes 7) ; check.py OK ; wrchina_updated 2026-12-06.
 - Partie C : WebSearch (extended) « seemeta wild rift champions win rate matchups expected » → https://seemeta.com/en/wild-rift/champions ; 4 morceaux + 2 lectures de date réussis (0 échec), mais WebFetch sert une copie en cache du 2026-12-05 07:57 UTC qui affiche « Stats for December 1, 2026 » (plus ancienne que counters_updated 2026-12-02, alors que /counters affiche December 5). Rien écrit, anciens matchups gardés.
 - Fin : builds.json mis à jour (meta_updated 2026-11-29 inchangé, wrchina_updated 2026-12-06, counters_updated 2026-12-02 inchangé). Total WebFetch ≈ 210 tentés, ≈ 152 réussis, ≈ 58 en échec (tous PROVENANCE_REQUIRED) ; page encore en échec : wrchina sylas.
+
+## Exécution du 2026-12-07 04:37 UTC
+
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-06, counters_updated 2026-12-02.
