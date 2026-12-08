@@ -2,12 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-12-03 04:37 UTC
-
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-02, counters_updated 2026-11-30.
-- Dates lues (WebSearch → WebFetch) : RPN https://www.riftpatchnotes.com/champion/ahri « updated 2026-11-29 » = meta_updated → partie A rien à faire ; wrchina https://wrchina.gg/c/nasus/ « stats updated 2026-12-02 » = wrchina_updated et partie A inchangée → partie B rien à faire (143 liens /c/ recopiés) ; SeeMeta https://seemeta.com/en/wild-rift/champions « Stats for November 30, 2026 » = counters_updated → partie C rien à faire. WebFetch : 3 réussis, 0 échec, aucune erreur.
-- Fin : builds.json inchangé (meta_updated 2026-11-29, wrchina_updated 2026-12-02, counters_updated 2026-11-30). Total WebFetch : 3 réussis, 0 échec.
-
 ## Exécution du 2026-12-04 04:37 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-02, counters_updated 2026-11-30.
@@ -45,3 +39,6 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - Bilan B : 140 pages complètes ; 2 périmées (ambessa 2026-11-21, warwick 2026-11-23) ; 2 plus anciennes que la ligne existante (copies en cache : nunu-willump 2026-11-28, yone 2026-11-28) → ignorées. 42 lignes ajoutées à wrchina.jsonl (dates 2026-12-06 et 2026-12-07), 96 identiques. Runes chinoises normalisées (凌弱 → Cheap Shot, 以绪塔尔种子罐 → Ixtali Seedjar) ; Twitch : lane Jungle retirée (check.py en échec sinon : runes vides). merge_meta.py 2026-11-29 → 143 champions, wrchina 142 ; objets inconnus seulement hors cœurs (mêmes 7) ; check.py OK ; wrchina_updated 2026-12-07.
 - Partie C (session principale) : WebSearch (extended) « seemeta wild rift champions win rate matchups expected » → https://seemeta.com/en/wild-rift/champions (« Stats for December 5, 2026 », page de 337 912 caractères) ; 4 WebFetch (offsets 0/100000/200000/300000) réussis, 0 échec : 33 + 33 + 36 + 11 champions → seemeta/1.json … 4.json. counters.py 2026-12-05 d'abord en échec sur 2 valeurs hors limites venant de la source (Rek'Sai, nouveau champion sans build dans l'appli : « Amumu vs Rek'Sai : valeurs hors limites 66.4 70.4 », « Rek'Sai vs Skarner : valeurs hors limites 34.5 29.9 ») ; contrôle croisé 778/778 OK, donc pas une erreur d'extraction → ces 2 lignes retirées des fichiers seemeta (counters.py les ignorait déjà). counters.py OK : 113 champions, 134 lanes ; check.py OK ; counters_updated 2026-12-05.
 - Fin : builds.json mis à jour (meta_updated 2026-11-29 inchangé, wrchina_updated 2026-12-07, counters_updated 2026-12-05). RPN : rien à faire. Total WebFetch ≈ 203 tentés (3 dates, ≈ 196 wrchina, 4 SeeMeta), ≈ 150 réussis, 53 en échec (tous PROVENANCE_REQUIRED) ; page encore sans données neuves : wrchina sylas (ancienne ligne gardée).
+
+## Exécution du 2026-12-08 04:37 UTC
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-07, counters_updated 2026-12-05.
