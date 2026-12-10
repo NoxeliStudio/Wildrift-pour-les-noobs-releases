@@ -136,3 +136,4 @@ kayn|Faux des Darkin|Moisson cruelle|Entaille sombre|Passe-muraille|Intrusion ob
 lillia|Bâton chargé de rêves|Frappe fleurie|Attention, désolée !|Graine tournoyante|Douce berceuse
 nocturne|Lames d'ombre|Crépuscule|Linceul des ténèbres|Horreur indicible|Paranoïa
 teemo|Guérilla|Fléchette aveuglante|Vélocité|Tir toxique|Piège nocif
+reksai|Fureur des Xer'Sai|Rage de la reine|Fouissement|Morsure furieuse|Ruée du Néant

@@ -57,6 +57,16 @@ Pages : `https://wrchina.gg/c/<slug>/` (même slug que RiftPatchNotes : `builds.
 4. Si « objets inconnus ignorés » n'est pas vide : nom anglais différent d'un objet connu → l'ajouter
    à `ITEM_ALIAS` dans merge_meta.py ; objet nouveau → `extra_items.json`. Relancer l'étape 3.
 
+## Nouveaux champions — automatique
+Si la liste des liens wrchina.gg (ou RiftPatchNotes /champions) contient un slug absent de `../builds.json` → `slugs` :
+1. WebFetch de sa page wrchina (prompt habituel) et de sa page RiftPatchNotes (prompt habituel + `"abilities": {"passive": [nom, description], "1": [...], "2": [...], "3": [...], "4": [...]}`).
+   Ajouter les lignes à `wrchina.jsonl` et `rpn.jsonl` (compétences traduites en français, courtes) ; si le slug a des tirets,
+   ajouter `"slug": "<slug>"` à la ligne (la clé `k` reste le slug sans tiret).
+2. Ajouter à `ddnames.txt` la ligne `<clé>|<passif>|<1>|<2>|<3>|<4>` (noms officiels français) si on les connaît.
+3. `python3 -I new_champ.py` : crée sa build de départ dans `new_champions.json` (cœur le plus joué, objets du top joueurs,
+   runes, bottes, sorts). Puis merge_meta.py, check.py et counters.py comme d'habitude (le champion entre aussi dans les matchups).
+4. Si son identifiant Data Dragon n'est pas « Clé avec majuscule » (ex. RekSai, MonkeyKing), l'ajouter à `DD_FIX` dans merge_meta.py.
+
 ## Matchups (counters) — chaque jour aussi
 Source : `https://seemeta.com/en/wild-rift/champions` (serveur chinois, Diamant+,
 winrate du champion contre chaque adversaire de sa lane + winrate « attendu »

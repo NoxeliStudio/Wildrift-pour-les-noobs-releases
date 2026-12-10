@@ -172,5 +172,48 @@
    "n": 24,
    "date": "2026-11-14"
   }
+ },
+ "reksai": {
+  "slug": "reksai",
+  "lanes": {
+   "jungle": {
+    "start": [
+     "Long Sword"
+    ],
+    "items": [
+     "The Collector",
+     "Mortal Reminder",
+     "Infinity Edge",
+     "Spear of Shojin",
+     "Guardian Angel"
+    ],
+    "situational": [
+     "Stridebreaker",
+     "Sterak's Gage",
+     "Black Cleaver",
+     "Trinity Force"
+    ],
+    "boots": "Plated Steelcaps",
+    "runes": [
+     "Conqueror",
+     "Sudden Impact",
+     "Chain Assault",
+     "Eyeball Collection",
+     "Legend: Alacrity"
+    ],
+    "spells": [
+     "Flash",
+     "Smite"
+    ],
+    "keys": [
+     "1",
+     "3",
+     "2"
+    ],
+    "rune_path": "Domination",
+    "keystone": "Conqueror",
+    "patch": "7.3e"
+   }
+  }
  }
 }
