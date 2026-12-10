@@ -2,12 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-12-05 04:37 UTC
-
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-04, counters_updated 2026-12-02.
-- Dates lues (WebSearch → WebFetch) : RPN https://www.riftpatchnotes.com/champion/ahri « updated 2026-11-29 » = meta_updated → partie A rien à faire ; wrchina https://wrchina.gg/c/nasus/ « stats updated 2026-12-04 » = wrchina_updated et partie A inchangée → partie B rien à faire (143 liens /c/ recopiés) ; SeeMeta (recherche → https://seemeta.com/en/wild-rift/counters) « Stats for December 2, 2026 » = counters_updated → partie C rien à faire. WebFetch : 3 réussis, 0 échec, aucune erreur.
-- Fin : builds.json inchangé (meta_updated 2026-11-29, wrchina_updated 2026-12-04, counters_updated 2026-12-02). Total WebFetch : 3 réussis, 0 échec.
-
 ## Exécution du 2026-12-06 04:37 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-04, counters_updated 2026-12-02.
@@ -40,3 +34,7 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - merge_meta.py 2026-12-06 → 143 champions, wrchina 140 (ambessa sylas warwick > 10 jours) ; objets inconnus seulement hors cœurs (mêmes 7) ; check.py OK ; meta_updated 2026-12-06, wrchina_updated 2026-12-09.
 - Partie C : WebSearch (extended) « seemeta wild rift champions win rate matchups expected » → https://seemeta.com/en/wild-rift/champions (copie en cache du 2026-12-08 05:49 UTC, « Stats for December 6, 2026 », page de 338 588 caractères ; /counters affiche December 7 mais n'a pas la colonne « attendu ») ; 4 WebFetch (offsets 0/100000/200000/300000) réussis, 0 échec : 32 + 35 + 37 + 11 champions → seemeta/1.json … 4.json. counters.py 2026-12-06 : contrôle croisé 842/850, les 8 écarts concernent tous Ashe (Dragon) ; Ashe relue une fois (1 WebFetch réussi) : valeurs identiques → écart de la source, pas d'extraction. 115 champions, 134 lanes ; check.py OK ; counters_updated 2026-12-06.
 - Fin : builds.json mis à jour (meta_updated 2026-12-06, wrchina_updated 2026-12-09, counters_updated 2026-12-06). Total WebFetch ≈ 445 tentés (8 dates/listes en session principale, ≈ 222 RPN + 4 listes, ≈ 209 wrchina, 5 SeeMeta), ≈ 305 réussis, ≈ 140 en échec (tous PROVENANCE_REQUIRED). Pages sans données neuves : RPN 18 en échec + 27 copies trop anciennes (anciennes lignes gardées) ; wrchina sylas (copie vide), 14 périmées.
+
+## Exécution du 2026-12-10 04:37 UTC
+
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-12-06, wrchina_updated 2026-12-09, counters_updated 2026-12-06.
