@@ -57,15 +57,25 @@ Pages : `https://wrchina.gg/c/<slug>/` (même slug que RiftPatchNotes : `builds.
 4. Si « objets inconnus ignorés » n'est pas vide : nom anglais différent d'un objet connu → l'ajouter
    à `ITEM_ALIAS` dans merge_meta.py ; objet nouveau → `extra_items.json`. Relancer l'étape 3.
 
+## Guides « Comment bien jouer » (guides.json)
+`guides.json` : un guide par champion `{"role", "forces", "faiblesses", "combos", "debut", "fin", "astuces"}`, résumé en
+français de la section « How to play » de wrchina.gg ; merge_meta.py le copie dans `../builds.json` → `guides`.
+Compétences notées `{P}` (passif), `{1}` `{2}` `{3}`, `{4}` (ultime) : l'appli les remplace par les noms de `abilities`.
+Pas de mise à jour automatique (les guides changent peu) ; pour un nouveau champion, WebFetch de sa page wrchina avec ce prompt
+et ajout de la réponse à guides.json :
+`Using only the "How to play" guide section of this page (and its matchup tips), output compact JSON one line, no notes, written in simple French for beginners (tutoiement): {"role": "<1-2 phrases : style de jeu et rôle>", "forces": [3-4 phrases courtes], "faiblesses": [3-4 phrases courtes], "combos": [2-4 combos, ex. "{2} → {1} → {4} : explication courte"], "debut": "<début de partie, 1-3 phrases>", "fin": "<milieu/fin de partie et combats d'équipe, 1-3 phrases>", "astuces": [3-5 astuces concrètes]}. Refer to abilities ONLY with the tokens {P} (passive), {1} (Q), {2} (W), {3} (E), {4} (R / ultimate), never by ability name. Item and rune names in English. Do not invent anything the page does not support.`
+Écrire « attaque de base » (jamais « auto » ni « AA ») et « charges » (pas « stacks »).
+
 ## Nouveaux champions — automatique
 Si la liste des liens wrchina.gg (ou RiftPatchNotes /champions) contient un slug absent de `../builds.json` → `slugs` :
 1. WebFetch de sa page wrchina (prompt habituel) et de sa page RiftPatchNotes (prompt habituel + `"abilities": {"passive": [nom, description], "1": [...], "2": [...], "3": [...], "4": [...]}`).
    Ajouter les lignes à `wrchina.jsonl` et `rpn.jsonl` (compétences traduites en français, courtes) ; si le slug a des tirets,
    ajouter `"slug": "<slug>"` à la ligne (la clé `k` reste le slug sans tiret).
 2. Ajouter à `ddnames.txt` la ligne `<clé>|<passif>|<1>|<2>|<3>|<4>` (noms officiels français) si on les connaît.
-3. `python3 -I new_champ.py` : crée sa build de départ dans `new_champions.json` (cœur le plus joué, objets du top joueurs,
+3. Ajouter son guide à `guides.json` (section ci-dessus).
+4. `python3 -I new_champ.py` : crée sa build de départ dans `new_champions.json` (cœur le plus joué, objets du top joueurs,
    runes, bottes, sorts). Puis merge_meta.py, check.py et counters.py comme d'habitude (le champion entre aussi dans les matchups).
-4. Si son identifiant Data Dragon n'est pas « Clé avec majuscule » (ex. RekSai, MonkeyKing), l'ajouter à `DD_FIX` dans merge_meta.py.
+5. Si son identifiant Data Dragon n'est pas « Clé avec majuscule » (ex. RekSai, MonkeyKing), l'ajouter à `DD_FIX` dans merge_meta.py.
 
 ## Matchups (counters) — chaque jour aussi
 Source : `https://seemeta.com/en/wild-rift/champions` (serveur chinois, Diamant+,

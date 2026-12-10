@@ -487,6 +487,11 @@ for c in comps:
 d['comps'] = comps
 
 d['abilities'] = abilities
+# Guides « Comment bien jouer » (guides.json, tirés de wrchina.gg) : {P} passif, {1}-{3} compétences, {4} ultime
+if os.path.exists(os.path.join(HERE, 'guides.json')):
+    d['guides'] = {k: g for k, g in json.load(open(os.path.join(HERE, 'guides.json'), encoding='utf-8')).items()
+                   if k in d['slugs']}
+    d['guides_source'] = 'wrchina.gg (section « How to play »), résumé en français'
 # Identifiants Data Dragon (Riot) : icônes, noms et descriptions officiels en français.
 DD_FIX = {'aurelionsol': 'AurelionSol', 'chogath': 'Chogath', 'drmundo': 'DrMundo', 'jarvaniv': 'JarvanIV',
           'kaisa': 'Kaisa', 'khazix': 'Khazix', 'kogmaw': 'KogMaw', 'ksante': 'KSante', 'leblanc': 'Leblanc',
