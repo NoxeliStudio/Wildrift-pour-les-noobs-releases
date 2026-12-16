@@ -2,11 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-12-08 04:37 UTC
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-07, counters_updated 2026-12-05.
-- Dates lues (WebSearch → WebFetch) : RPN https://www.riftpatchnotes.com/champion/ahri « updated 2026-11-29 » = meta_updated → partie A rien à faire ; wrchina https://wrchina.gg/c/nasus/ « stats updated 2026-12-07 » (confirmé sur /c/yasuo/) = wrchina_updated et partie A inchangée → partie B rien à faire (144 liens /c/ recopiés) ; SeeMeta https://seemeta.com/en/wild-rift/counters « Stats for December 5, 2026 » = counters_updated → partie C rien à faire. Remarque : WebFetch a servi des copies en cache du 2026-12-07 04:38-04:45 UTC (impossible d'obtenir une copie plus fraîche). WebFetch : 4 réussis, 0 échec, aucune erreur.
-- Fin : builds.json inchangé (meta_updated 2026-11-29, wrchina_updated 2026-12-07, counters_updated 2026-12-05). Total WebFetch : 4 réussis, 0 échec.
-
 ## Exécution du 2026-12-09 04:37 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-11-29, wrchina_updated 2026-12-07, counters_updated 2026-12-05.
@@ -45,3 +40,7 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - Bilan B : 62 lignes ajoutées à wrchina.jsonl (dates 2026-12-12 à 2026-12-14). Runes chinoises normalisées (凌弱 → Cheap Shot, 以绪塔尔种子罐 → Ixtali Seedjar) ; Smolder : lane « Duo (ADC) » vide retirée ; Twitch : lane Jungle retirée (check.py en échec sinon : runes vides). Aucun nouveau champion. merge_meta.py 2026-12-06 → 144 champions, wrchina 144 ; objets inconnus seulement hors cœurs (mêmes 7) ; check.py OK ; wrchina_updated 2026-12-14.
 - Partie C : https://seemeta.com/en/wild-rift/champions (lien recopié depuis /counters ; copie en cache du 2026-12-13 19:36 UTC, « Stats for December 12, 2026 », page de 337 368 caractères) ; 4 WebFetch (offsets 0/100000/200000/300000) réussis, 0 échec : 33 + 32 + 38 + 11 champions → seemeta/1.json … 4.json. counters.py 2026-12-12 OK du premier coup : contrôle croisé 826/826, 114 champions, 137 lanes ; check.py OK ; counters_updated 2026-12-12.
 - Fin : builds.json mis à jour (meta_updated 2026-12-06 inchangé, wrchina_updated 2026-12-14, counters_updated 2026-12-12). RPN : rien à faire. Total WebFetch 198 tentés (4 dates/listes, 190 wrchina, 4 SeeMeta), 150 réussis, 48 en échec (tous PROVENANCE_REQUIRED). Pages sans données neuves : wrchina swain et sylas (en échec), jarvan-iv lissandra warwick (périmées) — anciennes lignes gardées. Aucun nouveau champion.
+
+## Exécution du 2026-12-16 04:37 UTC
+
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-12-06, wrchina_updated 2026-12-14, counters_updated 2026-12-12.
