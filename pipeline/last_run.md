@@ -46,3 +46,4 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 ## Exécution du 2026-12-21 04:37 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-12-06 (RPN 2026-12-14 en cours : 27 champions faits jusqu'à gragas), wrchina_updated 2026-12-18, counters_updated 2026-12-16.
+- Dates lues (WebSearch → WebFetch) : RPN https://www.riftpatchnotes.com/champion/ahri « Updated 2026-12-14 » (copie du 2026-12-21 03:04 UTC) ≠ meta_updated → partie A à poursuivre (à partir de graves) ; wrchina https://wrchina.gg/c/nasus/ « stats updated 2026-12-21 » ≠ 2026-12-18 → partie B à faire (144 liens /c/ recopiés, aucun nouveau champion) ; SeeMeta https://seemeta.com/en/wild-rift/counters « Stats for December 19, 2026 » ≠ 2026-12-16 → partie C à faire. WebFetch : 3 réussis, 0 échec (3 WebSearch).
