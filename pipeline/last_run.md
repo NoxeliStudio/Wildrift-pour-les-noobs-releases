@@ -2,18 +2,6 @@
 
 Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 
-## Exécution du 2026-12-18 04:37 UTC
-
-- Début (exécution planifiée). Dates actuelles : meta_updated 2026-12-06, wrchina_updated 2026-12-16, counters_updated 2026-12-14.
-- Dates lues : RPN https://www.riftpatchnotes.com/champion/ahri « Updated 2026-12-14 » ≠ 2026-12-06 → partie A à faire ; wrchina https://wrchina.gg/c/nasus/ et /c/yasuo/ « stats updated 2026-12-18 » ≠ 2026-12-16 → partie B à faire (144 liens /c/ recopiés, aucun nouveau champion) ; SeeMeta « Stats for December 16, 2026 » ≠ 2026-12-14 → partie C à faire. WebFetch : 4 réussis, 0 échec.
-- Partie C : https://seemeta.com/en/wild-rift/champions (338 537 caractères) : 4 WebFetch réussis, 0 échec (32 + 34 + 37 + 12 champions).
-- Budget : exécution limitée à 100 appels web (6 WebSearch + 93 WebFetch = 99 utilisés, échecs compris), donc parties A et B partielles.
-- Partie A (RPN, liens recopiés depuis https://www.riftpatchnotes.com/champions) : 33 pages champions lues sur 144 (aatrox → gragas par ordre alphabétique), 0 échec ; 27 lignes ajoutées à rpn.jsonl (stats 2026-12-14, akshan 2026-12-12). Copies trop anciennes ignorées : akali, draven, fiora (2026-12-06), diana (2026-12-04), gragas (2026-10-12), bard (2026-09-20). **meta_updated volontairement laissé au 2026-12-06** : avec 2026-12-14, la prochaine exécution sauterait la partie A alors que 117 champions ne sont pas à jour. Prochaine exécution : reprendre la partie A à partir de graves (puis les 6 pages ignorées), et ne passer meta_updated à la nouvelle date qu'une fois la liste terminée.
-- Partie B (wrchina, préfixe « Today is 2026-12-18. ») : 49 pages champions demandées, 37 réussies, 12 en échec (+ 1 WebFetch réussi de https://wrchina.gg/). Échecs : karma lissandra vex poppy miss-fortune ziggs zed vi khazix kaisa shen volibear (anciennes lignes gardées). Erreurs exactes : `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. A link that WebSearch returns can usually be fetched without asking the user, so search for the page, then fetch the result link, even if it is this same URL. If you cannot find the page that way, ask the user to include the URL in a message, or retry once they reply: a retry sends them a new permission request and waits for them again."}` et (1re page refusée de chaque lot) `{"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time and was withdrawn. [suite identique]"}`. 3 WebSearch limités à wrchina.gg : seuls veigar, orianna, rell, malphite et nasus remontent.
-- Bilan B : 27 lignes ajoutées à wrchina.jsonl (2026-12-18, corki 2026-12-16) ; 10 copies en cache pas plus récentes ignorées (fiora gragas graves ezreal caitlyn chogath nami zoe olaf nautilus) ; 95 pages non demandées faute de budget. Aucun nouveau champion. merge_meta.py 2026-12-06 → 144 champions, wrchina 144, 27 champions changés ; objets inconnus : 6, hors cœurs ; check.py OK ; wrchina_updated 2026-12-18.
-- Partie C : counters.py 2026-12-16 OK : contrôle croisé 836/846, les 10 écarts concernent tous Ezreal (Dragon) ; Ezreal relu une fois (1 WebFetch réussi) : valeurs identiques → écart de la source. 114 champions, 138 lanes ; check.py OK ; counters_updated 2026-12-16.
-- Fin : builds.json mis à jour (meta_updated 2026-12-06 inchangé, wrchina_updated 2026-12-18, counters_updated 2026-12-16). Total WebFetch : 93 tentés, 81 réussis, 12 en échec (tous PROVENANCE_REQUIRED).
-
 ## Exécution du 2026-12-21 04:37 UTC
 
 - Début (exécution planifiée). Dates actuelles : meta_updated 2026-12-06 (RPN 2026-12-14 en cours : 27 champions faits jusqu'à gragas), wrchina_updated 2026-12-18, counters_updated 2026-12-16.
@@ -65,3 +53,7 @@ Début : 2026-11-15 16:27 UTC (déclenchement manuel)
 - Fusion : new_champ.py (aucun) ; merge_meta.py 2026-12-20 → 144 champions, 186 builds fusionnés, wrchina 138 (pages de plus de 10 jours avant le 2026-12-20 ignorées) ; objets inconnus : les 6 mêmes, hors cœurs ; check.py OK ; wrchina_updated 2026-12-28.
 - Partie C : seemeta/3.json avait des lanes « Baron Lane », « Dragon Lane », « Mid Lane » → normalisées en « Baron », « Dragon », « Mid » ; counters.py 2026-12-26 OK : contrôle croisé 854/854, 114 champions, 138 lanes ; check.py OK ; counters_updated 2026-12-26.
 - Fin : environ 110 WebSearch ; WebFetch 184 tentés : 158 réussis (3 dates/listes + 4 SeeMeta + 14 wrchina + 137 RPN), 26 en échec (tous PROVENANCE_REQUIRED). Leçon : pour RPN, WebSearch « riftpatchnotes <Nom> wild rift build » puis WebFetch marche presque toujours ; pour wrchina, WebSearch ne renvoie pas les pages /c/<slug>/ (seulement ~10 via « site:wrchina.gg » en mode extended). Aphelios et Renata Glasc : à ajouter après leur sortie CN (7 janvier).
+
+## Exécution du 2026-12-30 04:37 UTC
+
+- Début (exécution planifiée). Dates actuelles : meta_updated 2026-12-20, wrchina_updated 2026-12-28, counters_updated 2026-12-26.
